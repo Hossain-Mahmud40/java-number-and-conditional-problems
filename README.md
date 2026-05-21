@@ -1,23 +1,25 @@
-# Java Recursion Practice
+# Java Number and Conditional Problems
 
-This repository contains Java practice problems based on recursion.
+This repository contains Java practice problems based on loops, conditions, and number logic.
 
 ## Topics Covered
 
-- Recursive factorial
-- Recursive power
-- Recursive Fibonacci
+- Armstrong number
+- Strong number
+- Perfect number
+- Prime numbers in range
+- Lucky ID checking
+- Sales tax calculation
+- Calorie calculation
+- Digit counting
 - Sum of digits
-- Count digits
-- Array printing using recursion
-- Array sum using recursion
-- Recursive linear search
-- String reverse using recursion
-- Recursive palindrome checking
+- Fibonacci series
+- Factorial
+- Menu-driven calculator
 
 ## Purpose
 
-This repository helped me understand base cases, recursive calls, and how problems can be broken down into smaller subproblems.
+The goal of this repository is to practice basic Java logic using loops, conditions, and number-based problem solving.
 
 ## Language
 
